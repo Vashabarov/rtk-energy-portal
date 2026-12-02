@@ -1,0 +1,1 @@
+function a(o,t){const c=URL.createObjectURL(o),e=document.createElement("a");e.href=c,e.download=t,document.body.appendChild(e),e.click(),document.body.removeChild(e),URL.revokeObjectURL(c)}function n(o){return o.replace(/\s+/g,"_").replace(/[/\\?%*:|"<>]/g,"")}export{a as d,n as s};
